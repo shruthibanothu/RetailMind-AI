@@ -1,0 +1,22 @@
+[
+  {
+    "source": "customer_retention.txt",
+    "chunk_id": 0,
+    "text": "CUSTOMER RETENTION Customer retention focuses on encouraging existing customers to continue purchasing from a retailer. Common strategies include: 1. Loyalty and reward programs. 2. Personalized product recommendations. 3. Customer feedback collection. 4. Targeted offers for inactive customers. 5. Consistent customer support. RFM analysis can help categorize customers using: Recency: How recently a customer purchased. Frequency: How often a customer purchased. Monetary: How much a customer spent. RFM segments describe historical purchasing patterns. They do not guarantee future customer behavior."
+  },
+  {
+    "source": "sales_analysis.txt",
+    "chunk_id": 0,
+    "text": "RETAIL SALES ANALYSIS Sales analysis helps retailers understand business performance. Important metrics include: 1. Total Revenue: Sum of sales value. 2. Average Order Value: Revenue divided by order count. 3. Units Sold: Total quantity sold. 4. Customer Spending: Total purchases by a customer. 5. Monthly Revenue: Revenue grouped by month. 6. Product Revenue: Revenue grouped by product. Revenue is not the same as profit. Profit calculations require cost information. Historical sales trends can help identify seasonality, but historical patterns do not guarantee future results."
+  },
+  {
+    "source": "inventory_management.txt",
+    "chunk_id": 0,
+    "text": "INVENTORY MANAGEMENT Inventory management involves maintaining sufficient stock to meet customer demand while avoiding excessive inventory. Retailers should: 1. Monitor product sales trends. 2. Identify fast-moving and slow-moving products. 3. Establish reorder points using lead time and demand. 4. Review stock levels regularly. 5. Avoid purchasing decisions based only on revenue. Reorder Point = Average Daily Demand * Lead Time + Safety Stock Inventory decisions should consider actual stock levels, supplier lead times, demand variability and storage costs."
+  },
+  {
+    "source": "returns_management.txt",
+    "chunk_id": 0,
+    "text": "RETURNS MANAGEMENT Returns management involves processing and analyzing products returned by customers. Recommended practices: 1. Record the returned product and quantity. 2. Record the return date and reason. 3. Inspect returned items when applicable. 4. Identify recurring return patterns. 5. Review unusual return quantities for data errors. 6. Use return analysis to improve operational processes. A high return quantity alone does not prove that a product is defective. Return reasons and transaction context are necessary for further investigation."
+  }
+]
