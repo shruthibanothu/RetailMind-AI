@@ -1,0 +1,17 @@
+RETAIL SALES ANALYSIS
+
+Sales analysis helps retailers understand business performance.
+
+Important metrics include:
+1. Total Revenue: Sum of sales value.
+2. Average Order Value: Revenue divided by order count.
+3. Units Sold: Total quantity sold.
+4. Customer Spending: Total purchases by a customer.
+5. Monthly Revenue: Revenue grouped by month.
+6. Product Revenue: Revenue grouped by product.
+
+Revenue is not the same as profit.
+Profit calculations require cost information.
+
+Historical sales trends can help identify seasonality,
+but historical patterns do not guarantee future results.

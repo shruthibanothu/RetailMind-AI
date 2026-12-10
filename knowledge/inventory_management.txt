@@ -1,0 +1,16 @@
+INVENTORY MANAGEMENT
+
+Inventory management involves maintaining sufficient stock
+to meet customer demand while avoiding excessive inventory.
+
+Retailers should:
+1. Monitor product sales trends.
+2. Identify fast-moving and slow-moving products.
+3. Establish reorder points using lead time and demand.
+4. Review stock levels regularly.
+5. Avoid purchasing decisions based only on revenue.
+
+Reorder Point = Average Daily Demand * Lead Time + Safety Stock
+
+Inventory decisions should consider actual stock levels,
+supplier lead times, demand variability and storage costs.

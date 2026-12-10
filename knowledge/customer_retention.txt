@@ -1,0 +1,19 @@
+CUSTOMER RETENTION
+
+Customer retention focuses on encouraging existing customers
+to continue purchasing from a retailer.
+
+Common strategies include:
+1. Loyalty and reward programs.
+2. Personalized product recommendations.
+3. Customer feedback collection.
+4. Targeted offers for inactive customers.
+5. Consistent customer support.
+
+RFM analysis can help categorize customers using:
+Recency: How recently a customer purchased.
+Frequency: How often a customer purchased.
+Monetary: How much a customer spent.
+
+RFM segments describe historical purchasing patterns.
+They do not guarantee future customer behavior.
